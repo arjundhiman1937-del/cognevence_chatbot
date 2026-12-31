@@ -1,0 +1,25 @@
+query,expected
+hiya,greeting
+see you next week,goodbye
+thank you very much for the details,thanks
+is this a bot i am talking to,bot_identity
+name the programs you teach,courses
+what are the charges for web development,fees
+can i pay with a debit card,payment
+how can i sign up,admission
+can a commerce student learn this,eligibility
+what is the length of the data science program,duration
+are evening batches available,schedule
+is there any offline centre,mode
+do i get a certificate when i finish,certificate
+will you help me with job interviews,placement
+what is your cancellation and refund rule,refund
+can you give me some discount,scholarship
+how do i reach your support team,contact
+who painted the mona lisa,fallback
+can you fix my laptop,fallback
+what is bitcoin worth,fallback
+suggest a good recipe for dinner,fallback
+how tall is mount everest,fallback
+call my mother,fallback
+zzzz blorp,fallback

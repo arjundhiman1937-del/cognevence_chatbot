@@ -1,0 +1,41 @@
+query,expected
+hello there bot,greeting
+hey good morning,greeting
+ok bye then,goodbye
+i will see you tomorrow,goodbye
+thanks so much for your help,thanks
+"that helped, cheers",thanks
+are you an actual human,bot_identity
+may i know your name,bot_identity
+which courses can i take,courses
+do you have web development training,courses
+how much is the data science course,fees
+what will it cost me,fees
+is upi payment accepted,payment
+can i pay the amount in emi,payment
+how do i register myself,admission
+what is the procedure to enrol,admission
+i am a complete beginner can i join,eligibility
+is coding knowledge necessary,eligibility
+how many weeks is the python course,duration
+how long will it take to complete,duration
+do you run classes on weekends,schedule
+when is the next batch starting,schedule
+will the lectures be online,mode
+"i missed a lecture, is there a recording",mode
+will i receive any certification,certificate
+is a certificate provided at the end,certificate
+do you help students get jobs,placement
+is internship assistance provided,placement
+how do i get my money refunded,refund
+i want to cancel and get my fees back,refund
+any concession for students,scholarship
+is there a discount code,scholarship
+give me your helpline number,contact
+i need to speak to a real agent,contact
+what is the weather today,fallback
+who won the cricket match,fallback
+order me a pizza,fallback
+asdfgh qwerty,fallback
+sing a song for me,fallback
+what is the capital of france,fallback
